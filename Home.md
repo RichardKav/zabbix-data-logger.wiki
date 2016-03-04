@@ -6,7 +6,7 @@ The Zabbix data logger is a tool that is designed to take data directly from Zab
 
 The usage is fairly simple and is shown below:
 
-    Zabbix_datalogger.jar <Hostname> {silent}{s}**
+    Zabbix_datalogger.jar <Hostname> {silent}{s}
 
 The hostname is the only parameter that must be specified. This can be found listed in Zabbix. It will then write out to the following file Dataset_<hostname>.txt
 
