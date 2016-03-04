@@ -32,4 +32,4 @@ The main settings are for connecting to the database, which are used for direct 
 
 The final parameters "data.logger.zabbix.only.available.hosts" indicates if only Zabbix agents hosts should be detected or not. Hosts using IPMI will not be seen for example if this flag is set to true.
 
-The filter.begins and filter.isHost parameters are used by the data source adaptor that is used in the Logging tool and are only needed if the software using the data source adaptor class distinguishes between types of Zabbix Host.
+The filter.begins and filter.isHost parameters are used by the data source adaptor that is used in the Logging tool and are only needed if the software using the data source adaptor class distinguishes between types of Zabbix host.
