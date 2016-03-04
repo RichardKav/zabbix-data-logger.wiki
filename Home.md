@@ -6,13 +6,15 @@ The Zabbix data logger is a tool that is designed to take data directly from Zab
 
 The usage is fairly simple and is shown below:
 
-    Zabbix_Data_Logger.jar <Hostname> {silent}{s}
+    Zabbix_Data_Logger.jar <Hostname> {silent}{s}{json}{j}
 
-The hostname is the only parameter that must be specified. This can be found listed in Zabbix. It will then write out to the following file:
+The **hostname** is the only parameter that must be specified. This can be found listed in Zabbix. It will then write out to the following file:
 
     Dataset_<hostname>.txt
 
-The silent or s option is used to ensure the Zabbix Data Logger doesn't wait for console input as a means of telling it when to stop logging data. i.e. it continues until the process is killed. Normally typing "quit" will kill the application off after waiting for the final set of data to be written out to disk.
+The **silent or s** option is used to ensure the Zabbix Data Logger doesn't wait for console input as a means of telling it when to stop logging data. i.e. it continues until the process is killed. Normally typing "quit" will kill the application off after waiting for the final set of data to be written out to disk.
+
+The **json or j** option is used to use the JSON based interface for Zabbix and requires the ascetic-zabbix-api.properties configuration file. A complete example of this file is provided with the source code.
 
 # Zabbix Data Logger Config File
 
