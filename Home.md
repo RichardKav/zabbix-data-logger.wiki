@@ -8,7 +8,9 @@ The usage is fairly simple and is shown below:
 
     Zabbix_datalogger.jar <Hostname> {silent}{s}
 
-The hostname is the only parameter that must be specified. This can be found listed in Zabbix. It will then write out to the following file Dataset_<hostname>.txt
+The hostname is the only parameter that must be specified. This can be found listed in Zabbix. It will then write out to the following file:
+
+    Dataset_<hostname>.txt
 
 The silent or s option is used to ensure the Zabbix Data Logger doesn't wait for console input as a means of telling it when to stop logging data. i.e. it continues until the process is killed. Normally typing "quit" will kill the application off after waiting for the final set of data to be written out to disk.
 
