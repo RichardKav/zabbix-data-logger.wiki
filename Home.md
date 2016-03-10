@@ -1,6 +1,6 @@
 # What is the Zabbix Data Logger
 
-The Zabbix data logger is a tool that is designed to take data directly from Zabbix and write it to disk. It is used in any situation where you want metric data from hosts writing to disk for later processing, such as during an experiment.
+The Zabbix data logger is a tool that is designed to take data directly from Zabbix and write it to disk. It is used to write metric data from hosts to disk for later processing, such as during an experiment. The metrics that are logged to disk can be any reported to the Zabbix server. A list of standard metrics provided by a Zabbix agents can be found in the [Zabbix online manual](https://www.zabbix.com/documentation/3.2/manual/config/items/itemtypes/zabbix_agent).
 
 # Usage of the Zabbix Data Logger
 
